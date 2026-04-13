@@ -1,0 +1,26 @@
+.chefs-page { max-width: 1200px; margin: 0 auto; padding: 3rem 1.5rem; }
+
+.page-hero {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, var(--cream) 0%, #fde8d8 100%);
+  border-radius: 20px;
+}
+
+.page-hero h1 {
+  font-size: 2.6rem;
+  color: var(--brown);
+  margin-bottom: 0.6rem;
+}
+
+.page-hero p { color: var(--tan); font-size: 1.05rem; }
+
+.chefs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.75rem;
+}
+
+.status-msg { color: var(--tan); text-align: center; padding: 3rem; font-size: 1rem; }
+.status-msg.error { color: var(--primary); }

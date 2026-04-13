@@ -1,0 +1,10 @@
+{
+  "name": "recipe-nest",
+  "version": "1.0.0",
+  "description": "RecipeNest - Chef Portal Web Application",
+  "scripts": {
+    "setup": "node recipe-nest-backend/src/db/setup.js",
+    "backend": "node recipe-nest-backend/src/server.js",
+    "frontend": "npm run dev --prefix recipe-nest-frontend"
+  }
+}

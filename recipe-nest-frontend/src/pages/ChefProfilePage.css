@@ -1,0 +1,78 @@
+.chef-profile-page {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.chef-profile-header {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  background: #fff8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 2px 12px rgba(92,61,30,0.08);
+}
+
+.chef-profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #e8d5b7;
+  flex-shrink: 0;
+}
+
+.chef-profile-info h1 {
+  font-size: 2rem;
+  color: #5c3d1e;
+  margin: 0 0 0.75rem;
+}
+
+.chef-profile-info p {
+  color: #7a6652;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links a {
+  color: #c0392b;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.social-links a:hover { text-decoration: underline; }
+
+.chef-recipes-section h2 {
+  font-size: 1.6rem;
+  color: #5c3d1e;
+  margin-bottom: 1.5rem;
+}
+
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.not-found {
+  text-align: center;
+  padding: 4rem;
+  color: #5c3d1e;
+}
+
+.not-found a { color: #c0392b; }
+
+.status-msg { color: #7a6652; text-align: center; padding: 2rem; }
+
+@media (max-width: 600px) {
+  .chef-profile-header { flex-direction: column; align-items: center; text-align: center; }
+  .social-links { justify-content: center; }
+}
